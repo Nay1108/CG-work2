@@ -26,3 +26,4 @@
 · D键 - 顺时针旋转 (-10°)
 · ESC - 退出程序
 ## 2.运行效果gif
+![运行效果](https://github.com/Nay1108/CG-work2/blob/main/CG-env/1-ezgif.com-video-to-gif-converter.gif?raw=true)
